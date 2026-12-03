@@ -3,42 +3,127 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple & Compound Interest Practice Sheet</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="bg-slate-900 text-slate-100 min-h-screen flex items-center justify-center p-4">
+  <title>Download NID 2022 & 2021 Question Papers</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
 
-  <div class="max-w-md w-full bg-slate-800 border border-slate-700 rounded-2xl p-6 md:p-8 shadow-2xl text-center">
-    <!-- PDF Icon -->
-    <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center text-rose-400">
-      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
-              d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-      </svg>
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f4f6f9;
+      padding: 20px;
+      color: #1f2937;
+    }
+
+    .card {
+      background: #ffffff;
+      max-width: 480px;
+      width: 100%;
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #4b5563;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 13px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #f3f4f6;
+      color: #1f2937;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-secondary:hover {
+      background: #e5e7eb;
+    }
+
+    .meta {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <span class="badge">PDF • 13 Pages</span>
+    <h1>NID 2022 &amp; 2021 Question Papers</h1>
+    <p>
+      Includes GAT (Part A), CAT (Part B), and Answer Keys with Explanations
+      for both NID 2022 and NID 2021.
+    </p>
+
+    <div class="btn-group">
+      <!-- Forces file download on PC when hosted on a website -->
+      <a href="nid2022and2021.pdf" download="NID_2022_and_2021_Papers.pdf" class="btn btn-primary">
+        Download PDF to PC
+      </a>
+
+      <!-- Opens the PDF directly in a new browser tab -->
+      <a href="nid2022and2021.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+        Preview in Browser
+      </a>
     </div>
 
-    <!-- Title & Meta -->
-    <h1 class="text-xl md:text-2xl font-bold tracking-tight text-white mb-2">
-      Simple & Compound Interest
-    </h1>
-    <p class="text-slate-400 text-sm mb-6">
-      20 Practice Questions Sheet with Formula Guide & Answer Key
-    </p>
-
-    <!-- Download Button -->
-    <a href="./Simple%20and%20Compound%20Interest%20Practice%20Sheet.pdf"
-       download="Simple_and_Compound_Interest_Practice_Sheet.pdf"
-       class="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 font-semibold text-white bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] rounded-xl transition duration-150 shadow-lg shadow-indigo-600/30">
-      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
-              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-      </svg>
-      Download Practice PDF
-    </a>
-
-    <p class="text-xs text-slate-500 mt-4">
-      Direct PDF Download • Verified Clean File
-    </p>
+    <div class="meta">File: nid2022and2021.pdf</div>
   </div>
 
 </body>
